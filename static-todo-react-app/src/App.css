@@ -1,0 +1,50 @@
+/* centers the app */
+.app {
+  width: 100vw !important;
+  min-height: 100vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: hsl(124, 68%, 38%) !important;
+  color: #fcf806 !important;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+}
+
+/* the white card */
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 10px 20px rgba(0,0,0,.06);
+  padding: 1.25rem 1rem;
+}
+
+/* list styling */
+.todo-list {
+  list-style: none;
+  margin: .5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: .35rem;
+}
+
+.todo-list li {
+  position: relative;
+  padding: .5rem .75rem .5rem 2rem;
+  border-radius: 10px;
+}
+
+.todo-list li::before {
+  content: "";
+  position: absolute;
+  left: .9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: #3b82f6;
+}
